@@ -1,4 +1,4 @@
-# 🎮 PRCP-1012: PUBG Game Winner Prediction
+# 🎮 PUBG Game Winner Prediction
 
 An end-to-end Machine Learning pipeline and predictive analytics project to predict the win placement percentile (`winPlacePerc`) of players in a PUBG match and identify the critical gameplay factors that drive match victory.
 
