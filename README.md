@@ -127,8 +127,8 @@ Feature importance analysis reveals that winning in PUBG is overwhelmingly deter
 ### Option 2: Local Jupyter Notebook
 ```bash
 # Clone the repository
-git clone <https://github.com/Am4al/PUBG-Game-Winner-Prediction.git>
-cd <PUBG-Game-Winner-Prediction>
+git clone https://github.com/Am4al/PUBG-Game-Winner-Prediction.git
+cd PUBG-Game-Winner-Prediction
 
 # Install dependencies
 pip install numpy pandas matplotlib seaborn scikit-learn lightgbm xgboost
