@@ -5,7 +5,7 @@ An end-to-end Machine Learning pipeline and predictive analytics project to pred
 ---
 
 ## 📌 Project Overview
-* **Project Code:** PRCP-1012-GameWinnerPred
+* **Project:** PUBG Game Winner Prediction
 * **Task Type:** Continuous Regression
 * **Target Variable:** `winPlacePerc` (continuous percentile score between `0.0` [last place] and `1.0` [1st place/winner])
 * **Primary Objective:** Build a predictive model to accurately estimate match finish placement and analyze the strategic in-game factors that maximize the probability of winning.
