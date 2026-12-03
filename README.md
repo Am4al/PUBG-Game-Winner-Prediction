@@ -109,7 +109,6 @@ Feature importance analysis reveals that winning in PUBG is overwhelmingly deter
 
 ```
 ├── Final_PUBG_GameWinnerPred.ipynb    # Complete executed Jupyter Notebook (all tasks & outputs)
-├── PRCP-1012-GameWinnerPred.docx      # Official problem statement & project specification
 ├── README.md                          # Comprehensive project documentation
 └── .gitignore                         # Excludes large data files (>100 MB)
 ```
